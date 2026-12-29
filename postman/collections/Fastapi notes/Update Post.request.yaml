@@ -1,0 +1,6 @@
+$kind: http-request
+name: Update Post
+description: ""
+url: ""
+method: GET
+order: 4473810654565999

@@ -1,0 +1,19 @@
+$kind: http-request
+name: Login Request
+url: '{{URL}}/login'
+method: POST
+order: 4473810654569999
+body:
+  type: urlencoded
+  content:
+    - key: username
+      value: '{{login_email}}'
+    - key: password
+      value: '{{login_password}}'
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      if (pm.response.code === 200) {
+        pm.environment.set('JWT', pm.response.json().access_token);
+      }

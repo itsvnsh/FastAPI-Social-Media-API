@@ -1,0 +1,8 @@
+$kind: http-request
+name: Delete Post
+description: ""
+url: '{{URL}}/posts/10'
+method: DELETE
+headers:
+  Authorization: 'Bearer {{JWT}}'
+order: 4458917720380286

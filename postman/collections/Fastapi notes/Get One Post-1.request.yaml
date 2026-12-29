@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get One Post
+url: ""
+method: GET
+order: 4313113582129024

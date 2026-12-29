@@ -1,0 +1,10 @@
+name: 'DEV: fastapi'
+values:
+  - key: URL
+    value: 'http://127.0.0.1:8000'
+  - key: JWT
+    value: ''
+  - key: login_email
+    value: ''
+  - key: login_password
+    value: ''

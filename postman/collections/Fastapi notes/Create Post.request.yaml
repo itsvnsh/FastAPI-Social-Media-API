@@ -1,0 +1,15 @@
+$kind: http-request
+url: '{{URL}}/posts/'
+method: POST
+headers:
+  Authorization: 'Bearer {{JWT}}'
+body:
+  type: json
+  content: |-
+    {
+        "title":"Hi vaidehi  ",
+        "content":"i found your account when are you going to come to the gym",
+        "published": true,
+        "rating":4.3
+    }
+order: 3051909534175465
